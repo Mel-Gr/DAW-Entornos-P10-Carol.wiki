@@ -12,3 +12,34 @@ Como el proyecto se divide en 4 grandes bloques, la división de tareas será la
 * STRINGS: Tanto Oscar como Marcos colaborarán en esta parte, cada uno con sus tareas asignadas.
 * NUMEROS: Aquí también colaborarán Marcos y Oscar para completar este bloque, cada uno encargándose de distintas tareas.
 * ARRAYS: En este bloque, las cuatro personas del grupo aportarán una parte del código
+
+## Detalles
+Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluídos en el código, que han sido asignados personalmente a cada uno de los desarroladores, y han de ser supervisados y validados por la coordinadora.
+
+### Decimales `[Aitor]`
+* Redondear el número al alza.
+* Eliminar los decimales del número.
+* Dados tres coeficientes, ejecutar la ecuación de segundo grado.
+
+### Strings
+* Calcular la longitud de un nombre
+* Escribir el nombre todo en mayúsculas y todo en minúsculas
+* Devolver el número de ocurrencias de una letra
+* Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario.
+* Dado un String, repetir cada ocurrencia de su letra. (Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd.)
+* Dados dos Strings, borrar del primero las apariencias del segundo. (Por ejemplo, dado `Real Zaragoza es de la realeza` y `Real` ̧ la función devolverá Zaragoza es de la eza.)
+
+### Números
+* Calcular si el número es primo
+* Calcular el factorial
+* Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos).
+* Devolver los primeros 15 números de la serie de Pell.
+* Devolver si un número es un número de Armstrong, o no.
+* Devolver si un número es un número de la suerte, o no.
+
+### Arrays
+* Calcular máximo
+* Calcular mínimo
+* Calcular la mediana `[Carol]`
+* Calcular la media
+* Ordenar un Array de menor a mayor `[Carol]`
