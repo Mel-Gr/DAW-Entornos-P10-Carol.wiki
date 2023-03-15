@@ -22,24 +22,24 @@ Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluí
 * Dados tres coeficientes, ejecutar la ecuación de segundo grado.
 
 ### Strings
-* Calcular la longitud de un nombre
-* Escribir el nombre todo en mayúsculas y todo en minúsculas
-* Devolver el número de ocurrencias de una letra
-* Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario.
-* Dado un String, repetir cada ocurrencia de su letra. (Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd.)
-* Dados dos Strings, borrar del primero las apariencias del segundo. (Por ejemplo, dado `Real Zaragoza es de la realeza` y `Real` ̧ la función devolverá Zaragoza es de la eza.)
+* Calcular la longitud de un nombre `[Marcos]`
+* Escribir el nombre todo en mayúsculas y todo en minúsculas `[Marcos]`
+* Devolver el número de ocurrencias de una letra `[Oscar]`
+* Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario. `[Marcos]`
+* Dado un String, repetir cada ocurrencia de su letra. (Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd.) `[Oscar]`
+* Dados dos Strings, borrar del primero las apariencias del segundo. (Por ejemplo, dado `Real Zaragoza es de la realeza` y `Real` ̧ la función devolverá Zaragoza es de la eza.) `[Oscar]`
 
 ### Números
-* Calcular si el número es primo
-* Calcular el factorial
-* Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos).
-* Devolver los primeros 15 números de la serie de Pell.
-* Devolver si un número es un número de Armstrong, o no.
-* Devolver si un número es un número de la suerte, o no.
+* Calcular si el número es primo `[Marcos]`
+* Calcular el factorial `[Oscar]`
+* Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos). `[Marcos]`
+* Devolver los primeros 15 números de la serie de Pell. `[Oscar]`
+* Devolver si un número es un número de Armstrong, o no. `[Marcos]`
+* Devolver si un número es un número de la suerte, o no. `[Oscar]`
 
 ### Arrays
-* Calcular máximo
-* Calcular mínimo
+* Calcular máximo `[Marcos]`
+* Calcular mínimo `[Aitor]`
 * Calcular la mediana `[Carol]`
-* Calcular la media
+* Calcular la media `[Oscar]`
 * Ordenar un Array de menor a mayor `[Carol]`
