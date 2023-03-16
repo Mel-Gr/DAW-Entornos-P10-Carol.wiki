@@ -15,17 +15,24 @@ Como el proyecto se divide en 4 grandes bloques, la división de tareas será la
 
 ## Detalles
 Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluídos en el código, que han sido asignados personalmente a cada uno de los desarroladores, y han de ser supervisados y validados por la coordinadora.
+***
+
+**TODOS LOS MÉTODOS DEBEN DEVOLVER EL RESULTADO, NO IMPRIMIRLO POR PANTALLA **
+***
+
 
 ### Decimales `[Aitor]`
+Dado un número decimal, habrá que crear un método para redondearlo al alza, y otro para eliminar los decimales de dicho número. Además en esta clase deberá haber un método, que si le introduces tres números, devuelva el resultado de la ecuación de segundo grado.
 * Redondear el número al alza.
 * Eliminar los decimales del número.
 * Dados tres coeficientes, ejecutar la ecuación de segundo grado.
 
 ### Strings
+En esta clase se deben hacer seis métodos que trabajes sobre Strings. Dado un string, hay que calcular su longitud, hay que pasarlo todo a mayúsculas, hay que pasarlo todo a mayúsculas y duplicar cada letra. Dado un string y una letra, hay que devolver un número indicando cuántas veces aparece dicha letra en dicho string. Por último, dados dos Strings y un número, hay que hacer un método para que ambos strings se repitan ese número de veces; y dados dos Strings, hay que eliminar del primero el segundo, es decir, borrar todas las veces que aparezca el segundo del primero.
 * Calcular la longitud de un nombre `[Marcos]`
-* Escribir el nombre todo en mayúsculas y todo en minúsculas `[Marcos]`
+* Escribir el nombre todo en mayúsculas y todo en minúsculas (en dos métodos distintos) `[Marcos]`
 * Devolver el número de ocurrencias de una letra `[Oscar]`
-* Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario. `[Marcos]`
+* Dados dos Strings distintos, hacer que se repitan las veces que informe el usuario. (Por ejemplo: Hola, Casa y 2 pasaría a ser HolaCasaHolaCasa) `[Marcos]`
 * Dado un String, repetir cada ocurrencia de su letra. (Por ejemplo: NBA se convierte en NNBBAA, Madrid en MMaaddrriidd.) `[Oscar]`
 * Dados dos Strings, borrar del primero las apariencias del segundo. (Por ejemplo, dado `Real Zaragoza es de la realeza` y `Real` ̧ la función devolverá Zaragoza es de la eza.) `[Oscar]`
 
@@ -38,6 +45,7 @@ Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluí
 * Devolver si un número es un número de la suerte, o no. `[Oscar]`
 
 ### Arrays
+El array recibido será un array de enteros, del cuál habrá que identificar el máximo, el mínimo, la media de todos los números del array y la mediana, así como ordenar los números de menor a mayor.
 * Calcular máximo `[Marcos]`
 * Calcular mínimo `[Aitor]`
 * Calcular la mediana `[Carol]`
