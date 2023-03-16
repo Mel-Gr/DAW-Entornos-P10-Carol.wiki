@@ -17,7 +17,7 @@ Como el proyecto se divide en 4 grandes bloques, la división de tareas será la
 Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluídos en el código, que han sido asignados personalmente a cada uno de los desarroladores, y han de ser supervisados y validados por la coordinadora.
 ***
 
-**TODOS LOS MÉTODOS DEBEN DEVOLVER EL RESULTADO, NO IMPRIMIRLO POR PANTALLA **
+**TODOS LOS MÉTODOS DEBEN DEVOLVER EL RESULTADO, NO IMPRIMIRLO POR PANTALLA**
 ***
 
 
