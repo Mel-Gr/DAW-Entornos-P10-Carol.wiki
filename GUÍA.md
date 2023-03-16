@@ -38,6 +38,8 @@ Es muy importante que antes de crear la rama, _**cambiemos la rama de la que sal
 
 > ![image](https://user-images.githubusercontent.com/106676148/225622134-57145e43-5ef6-4be6-a546-42eb4386506a.png)
 
+Una vez le demos a "Create branch" ya tendremos nuestra rama creada. Para poder acceder a ella, tendremos que ir a la pestaña de `Code` y seleccionar la rama que hemos creado. Cuando importemos el trabajo a eclipse, podremos trabajar desde esta rama.
+
 
 
 
