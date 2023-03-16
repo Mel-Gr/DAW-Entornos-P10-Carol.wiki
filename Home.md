@@ -37,6 +37,7 @@ En esta clase se deben hacer seis métodos que trabajes sobre Strings. Dado un s
 * Dados dos Strings, borrar del primero las apariencias del segundo. (Por ejemplo, dado `Real Zaragoza es de la realeza` y `Real` ̧ la función devolverá Zaragoza es de la eza.) `[Oscar]`
 
 ### Números
+En esta clase se recibirá un número entero, al cual se le realizarán diversas comprobaciones. Hay que hacer un método con cada comprobación. En el caso de la los 15 números de la serie de Pell se devolverá un String con los mismos. En el de la hora, también se devolverá un string. Los demás, menos el factorial (que devuelve un entero), devolverán un boolean.
 * Calcular si el número es primo `[Marcos]`
 * Calcular el factorial `[Oscar]`
 * Dado un número en segundos, devolver horas y minutos (3680 segundos son 1 hora, 1 min, y 20 segundos). `[Marcos]`
