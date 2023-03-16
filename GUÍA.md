@@ -12,9 +12,9 @@ Una vez hemos accedido al repositorio, veremos una página así:
 
 > ![image](https://user-images.githubusercontent.com/106676148/225616971-b146b9c2-3c5b-4442-980e-faf32437bc80.png)
 
-Esta es la página principal del repositorio, en la que tenemos un menú con 4 pestañas importantes para nuestro proyecto (marcadas en rojo). En la pestaña de `Code` tenemos las carpetas y ficheros del código, en la pestaña `Issues` tenemos las diferentes tareas a completar para el proyecto, en la pestaña `Proyect` tenemos el tablero Kanban con diferentes apartados para ver cómo avanza el proyecto, y en la pestaña `Wiki` tenemos, entre otras cosas, esta guía.
+Esta es la página principal del repositorio, en la que tenemos un menú con 4 pestañas importantes para nuestro proyecto (marcadas en rojo). En la pestaña de `Code` tenemos las carpetas y ficheros del código, en la pestaña `Issues` tenemos las diferentes tareas a completar para el proyecto, en la pestaña `Project` tenemos el tablero Kanban con diferentes apartados para ver cómo avanza el proyecto, y en la pestaña `Wiki` tenemos, entre otras cosas, esta guía.
 
-Para poder ver qué tareas tenemos asignadas y cuáles pendientes, tenemos que pinchar o bien en `Proyect` o bien en `Issues`. En este caso vamos a empezar por ver la pestaña `Proyect`. Cuando pinchemos en esta pestaña nos aparecerá un proyecto, y al pinchar en él, podremos acceder al tablero Kanban. En esta tablero, tenemos 4 columnas:
+Para poder ver qué tareas tenemos asignadas y cuáles pendientes, tenemos que pinchar o bien en `Project` o bien en `Issues`. En este caso vamos a empezar por ver la pestaña `Project`. Cuando pinchemos en esta pestaña nos aparecerá un proyecto, y al pinchar en él, podremos acceder al tablero Kanban. En esta tablero, tenemos 4 columnas:
 
 * To do: En esta columna están todas las tareas que quedan por hacer. En cada una de las tareas podemos ver a quién está asignada, ya que aparece su foto de perfil en ella.
 * In porgress: En esta columna estarán todas las tareas en las que se esté trabajando en ese momento. Es muy importante **MOVER LAS TAREAS A ESTA COLUMNA** cuando se empiecen.
