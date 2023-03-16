@@ -8,10 +8,10 @@ En esta práctica tendremos que usar GitHub para coordinar un pequeño proyecto 
 
 Se ha creado un repositorio con un fork desde un repositorio del profesor, así como un proyecto con un tablero Kanban básico para dividir y asignar las tareas. El equipo para este proyecto se compone de Oscar, Marcos y Aitor C., coordinados por Carol.
 Como el proyecto se divide en 4 grandes bloques, la división de tareas será la siguiente:
-* DECIMALES: De esta parte del proyecto se encargará Aitor al completo
-* STRINGS: Tanto Oscar como Marcos colaborarán en esta parte, cada uno con sus tareas asignadas.
-* NUMEROS: Aquí también colaborarán Marcos y Oscar para completar este bloque, cada uno encargándose de distintas tareas.
-* ARRAYS: En este bloque, las cuatro personas del grupo aportarán una parte del código
+* DECIMALES: De esta parte del proyecto se encargará Aitor al completo. Se creará en la clase `Decimal`.
+* STRINGS: Tanto Oscar como Marcos colaborarán en esta parte, cada uno con sus tareas asignadas. Se creará en la clase `Hilo`.
+* NUMEROS: Aquí también colaborarán Marcos y Oscar para completar este bloque, cada uno encargándose de distintas tareas. Se creará en la clase `Numero`.
+* ARRAYS: En este bloque, las cuatro personas del grupo aportarán una parte del código. Se creará en la clase `Arreglo`.
 
 ## Detalles
 Dentro de cada uno de los bloques, hay una serie de puntos que deben ser incluídos en el código, que han sido asignados personalmente a cada uno de los desarroladores, y han de ser supervisados y validados por la coordinadora.
