@@ -40,6 +40,24 @@ Es muy importante que antes de crear la rama, _**cambiemos la rama de la que sal
 
 Una vez le demos a "Create branch" ya tendremos nuestra rama creada. Para poder acceder a ella, tendremos que ir a la pestaña de `Code` y seleccionar la rama que hemos creado. Cuando importemos el trabajo a eclipse, podremos trabajar desde esta rama. [[Tutorial de eclipse y git](https://github.com/utnfrrojava/eclipse-git-tutorial)]
 
+## Cómo terminar y cerrar una tarea
+Una vez hecho el commit y el push a la rama correspondiente (se debe trabajar cada tarea en la rama abierta para ello), se deben hacer dos cosas. Por un lado, hay que `crear una pull request` a la rama dev de nuestra tarea; y por otro, hay que cerrar la tarea y moverla a la parte de "DONE". Si la pull request no es aprobada, la coordinadora volverá a reabrir la tarea con el comentario de por qué no ha sido completada.
+
+### Crear una pull request
+Para crear una pull request nos vamos a la página principal del repositorio y luego a la tercera pestaña. Una vez en la pestaña `pull request`, veremos algo así:
+
+> ![image](https://user-images.githubusercontent.com/106676148/226450287-5f6a279f-777b-480f-9223-3a9885a15df0.png)
+
+Vamos a pinchar en el botón verde de arriba a la derecha para crear una nueva pull request. Cuando le damos a ese boton, se nos abrirá una página parecida a esta:
+
+> ![image](https://user-images.githubusercontent.com/106676148/226451283-16c511b5-3b7c-457e-a4fd-0f99eaf3f155.png)
+
+Aquí tenemos que escoger las ramas que queremos mergear. A la derecha (en rojo) tenemos que seleccionar la rama con la que hemos trabajado del repositorio con el que hemos trabajado; a la izquierda tenemos que seleccionar la rama con la que queremos hacer el merge (en el caso de este proyecto `siempre` será la **rama DEV** del repositorio Mel-Gr/DAW-Entornos-P10-Carol) en verde. Una vez hemos seleccionado lo que queremos mergear, nos debería salir algo así:
+
+> ![image](https://user-images.githubusercontent.com/106676148/226453176-4a0c08ca-48cb-46a4-8315-6fa3fb0e688d.png)
+
+Una vez aquí, le daríamos a "Create pull request", el botón verde de la derecha, y crearíamos la pull request, que deberá ser revisada y aprobada por la coordinadora antes de ser completada.
+
 
 
 
